@@ -26,5 +26,4 @@ def get(url, timeout=30, as_json=False):
     except urllib.error.HTTPError as e:
         return (None, e.code) if as_json else (b"", e.code)
     except Exception:
-        # network errors just mean "no data", callers handle empty results
         return (None, 0) if as_json else (b"", 0)
