@@ -1,8 +1,3 @@
-# optional AI summary. off by default, nothing breaks without it.
-#
-# works with any OpenAI-compatible endpoint (openai, groq, local llama.cpp server,
-# whatever). set G3NTLE_API_BASE and G3NTLE_API_KEY and it talks to that.
-# no key = the offline analyst does the job instead, which is fine honestly.
 import json
 import os
 import urllib.request
