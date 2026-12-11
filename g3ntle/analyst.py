@@ -1,6 +1,3 @@
-# offline analyst. reads the collected json and turns it into simple notes.
-# no magic here, just the stuff I look at manually anyway.
-
 
 def run(results):
     notes = []
