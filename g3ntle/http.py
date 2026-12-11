@@ -1,4 +1,3 @@
-# tiny http helper. stdlib only on purpose, no requests needed.
 import json
 import urllib.request
 import urllib.error
