@@ -1,8 +1,3 @@
-# g3ntle — cli entrypoint
-#
-# recon  = run all passive modules against a domain, save json + markdown
-# diff   = compare a fresh scan against an older json, show what changed
-# explain= offline analyst notes (and optional ai summary, if env is set)
 import argparse
 import json
 import sys
